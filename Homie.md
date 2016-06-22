@@ -1,7 +1,6 @@
 # Wikirepo
 
-Wiki del repositorio forkeado.
-
+Wiki del repositorio [forkeado.](https://github.com/Cyknus/repositorio/wiki/Forkeado)
 Antes que nada:
 
 + Sí, "forkeado" no existe.
